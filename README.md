@@ -1,4 +1,4 @@
-# FC Barcelona Footballer CNN Classifier (TensorFlow & FastAPI)
+# Footballer CNN Classifier (TensorFlow & FastAPI)
 
 A modern Convolutional Neural Network (CNN) web application built using **TensorFlow, FastAPI, and Vanilla HTML/CSS/JS**. The project is themed in FC Barcelona (Blaugrana) colors with a dark glassmorphic dashboard, real-time training graphs, and an interactive prediction sandbox to import/upload images to see classifier predictions and layer activation maps.
 
